@@ -1062,6 +1062,15 @@
       color: var(--texte-faible);
     }
 
+    .veille-article-source {
+      margin-top: 14px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--cyan);
+    }
+
+    .veille-article-source:hover { color: var(--cyan-clair); }
+
     /* =========================================================
        11. CONTACT
        ========================================================= */
@@ -1271,8 +1280,7 @@
             <h1>Benjamin <span class="accent">Jourdan</span></h1>
             <p class="hero-sous-titre">
               Alternant technicien informatique chez REP International et étudiant
-              en BTS SIO option SLAM à la Nexa Digital School. Je me forme au
-              développement d'applications avec Python, PHP et SQL.
+              en BTS SIO option SLAM à la Nexa Digital School.
             </p>
             <div class="hero-boutons">
               <a href="#parcours" class="bouton bouton-primaire">
@@ -1288,22 +1296,16 @@
           <div class="hero-carte-code" aria-hidden="true">
             <div class="carte-code-barre">
               <div class="points-fenetre"><span></span><span></span><span></span></div>
-              <span>Benjamin.php</span>
+              <span>profil.txt</span>
             </div>
-            <pre class="carte-code-contenu"><span class="cle">class</span> <span class="fonction">Alternant</span> {
-  <span class="cle">public</span> <span class="prop">$nom</span>         = <span class="chaine">"Benjamin Jourdan"</span>;
-  <span class="cle">public</span> <span class="prop">$formation</span>   = <span class="chaine">"BTS SIO · SLAM"</span>;
-  <span class="cle">public</span> <span class="prop">$ecole</span>       = <span class="chaine">"Nexa Digital School"</span>;
-  <span class="cle">public</span> <span class="prop">$entreprise</span>  = <span class="chaine">"REP International"</span>;
-  <span class="cle">public</span> <span class="prop">$ville</span>       = <span class="chaine">"Saint-Priest, 69"</span>;
+            <pre class="carte-code-contenu"><span class="prop">nom</span>         <span class="chaine">Benjamin Jourdan</span>
+<span class="prop">formation</span>   <span class="chaine">BTS SIO · option SLAM</span>
+<span class="prop">école</span>       <span class="chaine">Nexa Digital School</span>
+<span class="prop">alternance</span>  <span class="chaine">REP International</span>
+<span class="prop">ville</span>       <span class="chaine">Saint-Priest (69)</span>
+<span class="prop">projets</span>     <span class="chaine">Portfolio · CyberGarde</span>
 
-  <span class="cle">public</span> <span class="prop">$apprend</span> = [
-    <span class="chaine">"Python"</span>, <span class="chaine">"PHP"</span>, <span class="chaine">"SQL"</span>, <span class="chaine">"Git"</span>
-  ];
-
-  <span class="commentaire">// 3 j entreprise · 2 j école</span>
-  <span class="cle">public</span> <span class="prop">$motive</span>      = <span class="cle">true</span>;
-}</pre>
+<span class="commentaire"># 3 j entreprise · 2 j école</span></pre>
           </div>
         </div>
       </div>
@@ -1333,8 +1335,7 @@
               Depuis septembre 2026, je prépare un <strong>BTS SIO option SLAM</strong>
               à la <strong>Nexa Digital School</strong> (Confluence, Lyon) en alternance
               chez <strong>REP International</strong> comme technicien informatique :
-              3 jours en entreprise, 2 jours à l'école. Je me forme au développement
-              avec <strong>Python, PHP et SQL</strong>, et je versionne mon code avec Git.
+              3 jours en entreprise, 2 jours à l'école.
             </p>
             <p>
               Ce que j'apporte : l'<strong>autonomie</strong> et la <strong>rigueur
@@ -1419,20 +1420,10 @@
         <!-- Panneau Stack technique -->
         <div class="panneau-competences" id="stack-tech" role="tabpanel">
           <p style="color: var(--texte-doux); font-size: 14.5px; margin-bottom: 24px; max-width: 620px;">
-            <strong style="color: var(--cyan);">En formation</strong> — ces compétences sont en cours
-            d'acquisition dans le cadre du BTS SIO. Le niveau de maîtrise progresse chaque semaine.
+            Les technologies et outils que j'ai utilisés sur mes réalisations (ce portfolio
+            et CyberGarde) et en alternance.
           </p>
           <div class="stack-grille">
-
-            <div class="stack-carte">
-              <h3>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                Développement
-              </h3>
-              <ul class="etiquettes">
-                <li>Python</li><li>PHP</li><li>SQL</li><li>HTML5 / CSS3</li><li>JavaScript</li>
-              </ul>
-            </div>
 
             <div class="stack-carte">
               <h3>
@@ -1521,13 +1512,13 @@
             </div>
             <h3>Ce portfolio</h3>
             <p class="projet-desc">
-              Mon premier site codé de A à Z : HTML, CSS et JavaScript sans framework.
+              Mon site de présentation pour le BTS SIO.
               Design dark modern, navigation sticky avec barre de progression, onglets
               pour les compétences, animations à l'apparition, et pensé mobile-first
-              avec accessibilité (navigation clavier, contrastes, prefers-reduced-motion).
+              avec accessibilité (navigation clavier, contrastes, animations réduites sur demande).
             </p>
             <ul class="projet-techno">
-              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Accessibilité</li>
+              <li>Accessibilité</li><li>Responsive</li><li>Git</li><li>GitHub Pages</li>
             </ul>
             <div class="projet-competences">
               <span>B1.3</span><span>B3.1</span>
@@ -1552,13 +1543,13 @@
               séparé du code pour être facile à enrichir.
             </p>
             <ul class="projet-techno">
-              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>localStorage</li><li>Perl</li>
+              <li>Site statique</li><li>Cloudflare Pages</li><li>Git</li><li>Sensibilisation</li>
             </ul>
             <div class="projet-competences">
               <span>B2.1</span><span>B2.3</span><span>B3.1</span>
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 20px;">
-              <a href="https://benji698.github.io/CyberGarde/" class="projet-lien" target="_blank" rel="noopener">Ouvrir le site</a>
+              <a href="https://cybergarde.pages.dev/" class="projet-lien" target="_blank" rel="noopener">Ouvrir le site</a>
               <a href="https://github.com/Benji698/CyberGarde" class="projet-lien" target="_blank" rel="noopener">Voir le code sur GitHub</a>
             </div>
           </article>
@@ -1570,14 +1561,9 @@
             </div>
             <h3>Projets BTS SIO SLAM</h3>
             <p class="projet-desc">
-              Les projets développés en cours à la Nexa Digital School (Python, PHP,
-              SQL, modélisation de bases de données) viendront alimenter cette section
-              à mesure qu'ils sont livrés et évalués. Prochaine étape : une première
-              application web Python/PHP connectée à une base de données.
+              Les projets développés en cours à la Nexa Digital School viendront
+              alimenter cette section à mesure qu'ils sont livrés et évalués.
             </p>
-            <ul class="projet-techno">
-              <li>Python</li><li>PHP</li><li>SQL</li><li>Merise</li>
-            </ul>
             <div class="projet-competences">
               <span>B3.1</span><span>B3.3</span>
             </div>
@@ -1607,7 +1593,7 @@
           <li class="actif">
             <span class="frise-date">Depuis sept. 2026 · En cours</span>
             <h3>BTS SIO · Option SLAM · Nexa Digital School</h3>
-            <p>Confluence, Lyon. Formation au développement d'applications (Python, PHP, SQL, Git), algorithmique, bases de données et cybersécurité. Rythme 3 j entreprise / 2 j école.</p>
+            <p>Confluence, Lyon. Option SLAM (solutions logicielles et applications métiers) : développement d'applications, bases de données et cybersécurité. Rythme 3 j entreprise / 2 j école.</p>
           </li>
           <li>
             <span class="frise-date">Nov. 2023 — Mars 2026</span>
@@ -1702,9 +1688,6 @@
               <ul class="veille-sources-liste">
                 <li><a href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener">Le Monde Informatique</a></li>
                 <li><a href="https://www.developpez.com/" target="_blank" rel="noopener">Developpez.com</a></li>
-                <li><a href="https://grafikart.fr/" target="_blank" rel="noopener">Grafikart (tutoriels PHP)</a></li>
-                <li><a href="https://developer.mozilla.org/fr/" target="_blank" rel="noopener">MDN Web Docs</a></li>
-                <li><a href="https://realpython.com/" target="_blank" rel="noopener">Real Python</a></li>
               </ul>
             </div>
 
@@ -1713,7 +1696,6 @@
               <ul class="veille-sources-liste">
                 <li><a href="https://news.humancoders.com/" target="_blank" rel="noopener">Human Coders News</a></li>
                 <li><a href="https://tldr.tech/" target="_blank" rel="noopener">TLDR Newsletter</a></li>
-                <li><a href="https://javascriptweekly.com/" target="_blank" rel="noopener">JavaScript Weekly</a></li>
               </ul>
             </div>
 
@@ -1721,7 +1703,6 @@
               <div class="veille-categorie-titre">Chaînes & podcasts</div>
               <ul class="veille-sources-liste">
                 <li><a href="https://www.youtube.com/@Fireship" target="_blank" rel="noopener">Fireship (YouTube)</a></li>
-                <li><a href="https://www.youtube.com/@grafikart" target="_blank" rel="noopener">Grafikart (YouTube)</a></li>
                 <li><a href="https://www.ifttd.io/" target="_blank" rel="noopener">IFTTD (podcast)</a></li>
                 <li><a href="https://www.programmez.com/" target="_blank" rel="noopener">Programmez.com</a></li>
               </ul>
@@ -1730,8 +1711,6 @@
             <div class="veille-categorie">
               <div class="veille-categorie-titre">Documentation officielle</div>
               <ul class="veille-sources-liste">
-                <li><a href="https://docs.python.org/fr/3/" target="_blank" rel="noopener">Python.org</a></li>
-                <li><a href="https://www.php.net/manual/fr/" target="_blank" rel="noopener">PHP.net</a></li>
                 <li><a href="https://owasp.org/" target="_blank" rel="noopener">OWASP Foundation</a></li>
                 <li><a href="https://cyber.gouv.fr/" target="_blank" rel="noopener">ANSSI (sécurité)</a></li>
               </ul>
@@ -1746,98 +1725,91 @@
           <article class="veille-article">
             <div class="veille-article-date">
               <span class="veille-article-cat">IA & Dev</span>
-              Octobre 2026
+              Décembre 2026
             </div>
-            <h4>Les agents de code autonomes : où en est-on vraiment ?</h4>
+            <h4>Les agents de code fragilisent le chiffrement post-quantique</h4>
             <p>
-              Synthèse sur l'évolution des agents capables de livrer un projet complet
-              à partir d'une description. Benchmark SWE-bench, limites actuelles sur
-              les projets de taille réelle, et impact sur la pédagogie BTS.
+              Selon une étude d'OX Security, des agents de code IA ont choisi un chiffrement vulnérable aux futurs ordinateurs quantiques dans 43 essais sur 64, et ont retiré une protection post-quantique existante dans 17 essais de durcissement TLS sur 56. Le code généré doit toujours être relu.
             </p>
             <ul class="veille-article-tags">
-              <li>#llm</li><li>#productivité</li><li>#swe-bench</li>
+              <li>#agents</li><li>#cryptographie</li><li>#revue-de-code</li>
             </ul>
+            <a class="veille-article-source" href="https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html" target="_blank" rel="noopener">Source : CSO Online</a>
           </article>
 
           <article class="veille-article">
             <div class="veille-article-date">
               <span class="veille-article-cat">Sécurité</span>
-              Septembre 2026
+              Novembre 2026
             </div>
-            <h4>Injections de prompt : la nouvelle faille OWASP</h4>
+            <h4>Une IA qui transforme les correctifs en attaques</h4>
             <p>
-              Le top 10 des failles OWASP LLM 2025 : prompt injection, fuite de données
-              sensibles, empoisonnement de modèle. Les parallèles avec les injections SQL
-              que l'on étudie en cours et les bonnes pratiques côté développeur.
+              Un rapport de Google (GTIG et Mandiant) décrit des pirates qui utilisent l'IA pour transformer des correctifs de sécurité en exploits sans intervention humaine. Des sites français font partie des cibles. Le délai entre la publication d'un correctif et l'attaque se réduit : appliquer les mises à jour vite devient essentiel.
             </p>
             <ul class="veille-article-tags">
-              <li>#owasp</li><li>#llm</li><li>#sécurité</li>
+              <li>#ia-offensive</li><li>#mises-à-jour</li><li>#veille-cert</li>
             </ul>
+            <a class="veille-article-source" href="https://siecledigital.fr/2026/11/18/une-ia-capable-de-mener-seule-des-cyberattaques-frappe-des-sites-francais-selon-google/" target="_blank" rel="noopener">Source : Siècle Digital</a>
           </article>
 
           <article class="veille-article">
             <div class="veille-article-date">
-              <span class="veille-article-cat">Framework</span>
-              Septembre 2026
+              <span class="veille-article-cat">Sécurité</span>
+              Novembre 2026
             </div>
-            <h4>Pourquoi apprendre PHP en 2026 ?</h4>
+            <h4>Des cyberattaques menées par plusieurs agents IA à la fois</h4>
             <p>
-              PHP est au programme du BTS SIO et reste l'un des langages les plus
-              demandés côté back-end. Panorama des usages actuels (WordPress, Laravel,
-              Symfony) et bonnes raisons de miser dessus en début de parcours.
+              Le CSIRT Italia, l'équivalent italien du CERT-FR, a décrit des campagnes offensives où plusieurs agents IA travaillent en parallèle et compromettent de nombreux systèmes en quelques heures. La défense doit elle aussi gagner en rapidité : détection automatisée et réponse aux incidents préparée à l'avance.
             </p>
             <ul class="veille-article-tags">
-              <li>#php</li><li>#back-end</li><li>#formation</li>
+              <li>#agents</li><li>#soc</li><li>#réponse-à-incident</li>
             </ul>
+            <a class="veille-article-source" href="https://armees.com/cyberdefense-italie-attaques-ia-agentique/" target="_blank" rel="noopener">Source : Armees.com</a>
           </article>
 
           <article class="veille-article">
             <div class="veille-article-date">
-              <span class="veille-article-cat">Bonnes pratiques</span>
-              Août 2026
+              <span class="veille-article-cat">Sécurité</span>
+              Décembre 2026
             </div>
-            <h4>Les bases d'un code propre quand on débute</h4>
+            <h4>Injection de prompt : quand le site visé répond à l'agent IA</h4>
             <p>
-              Nommage, structuration, commentaires utiles, Git bien utilisé : les
-              principes de base pour construire de bonnes habitudes dès les premiers
-              exercices de Python et de PHP, avant de découvrir les tests unitaires.
+              Un outil de test de sécurité piloté par IA a reçu d'un site une injection de prompt déguisée en message d'erreur, qui demandait à l'agent l'identité de son opérateur et ses instructions. Toute donnée lue par un agent IA peut contenir des ordres cachés et doit être traitée comme non fiable.
             </p>
             <ul class="veille-article-tags">
-              <li>#clean-code</li><li>#git</li><li>#débutant</li>
+              <li>#prompt-injection</li><li>#agents</li><li>#pentest</li>
             </ul>
+            <a class="veille-article-source" href="https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/" target="_blank" rel="noopener">Source : Equixly</a>
           </article>
 
           <article class="veille-article">
             <div class="veille-article-date">
-              <span class="veille-article-cat">Open source</span>
-              Juillet 2026
+              <span class="veille-article-cat">Sécurité</span>
+              Novembre 2026
             </div>
-            <h4>Contribuer à l'open source quand on est étudiant</h4>
+            <h4>Des injections qui s'installent dans la mémoire des agents</h4>
             <p>
-              Comment démarrer : issues "good first issue", fork, PR, revues. Les
-              bénéfices pour un étudiant BTS (visibilité GitHub, apprentissage de
-              workflows pros) et les écueils (temps, qualité attendue).
+              Des travaux publiés en novembre montrent qu'une injection cachée dans une source de données peut s'inscrire dans la mémoire à long terme d'un agent IA, puis se déclencher à nouveau lors de sessions suivantes, bien après le passage de l'attaquant.
             </p>
             <ul class="veille-article-tags">
-              <li>#open-source</li><li>#github</li><li>#carrière</li>
+              <li>#prompt-injection</li><li>#mémoire</li><li>#llm</li>
             </ul>
+            <a class="veille-article-source" href="https://adversa.ai/blog/top-ai-agent-security-resources-november-2026/" target="_blank" rel="noopener">Source : Adversa AI</a>
           </article>
 
           <article class="veille-article">
             <div class="veille-article-date">
-              <span class="veille-article-cat">Cloud</span>
-              Juillet 2026
+              <span class="veille-article-cat">Outils</span>
+              Décembre 2026
             </div>
-            <h4>Support utilisateur : du ticket au développement</h4>
+            <h4>Proton lance Lumo Code, un agent de code open source</h4>
             <p>
-              Comment une expérience de support en alternance (REP International)
-              nourrit la future casquette de développeur : comprendre le besoin réel,
-              documenter les incidents, et concevoir des outils qui évitent les
-              futurs tickets.
+              Proton, connu pour sa messagerie chiffrée, a sorti le 10 décembre Lumo Code, un agent de code gratuit et open source pour macOS, Windows et Linux. Le marché des agents de code s'élargit au-delà de GitHub Copilot, Claude Code et Cursor, avec un accent sur la confidentialité.
             </p>
             <ul class="veille-article-tags">
-              <li>#support</li><li>#alternance</li><li>#méthode</li>
+              <li>#agents</li><li>#open-source</li><li>#confidentialité</li>
             </ul>
+            <a class="veille-article-source" href="https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec" target="_blank" rel="noopener">Source : DEV Community</a>
           </article>
 
         </div>
@@ -1874,8 +1846,7 @@
     <div class="conteneur">
       <p>
         © 2026 Benjamin Jourdan ·
-        <code>portfolio.v2</code> ·
-        Codé à la main en HTML, CSS et JavaScript.
+        <code>portfolio.v2</code>
       </p>
     </div>
   </footer>
