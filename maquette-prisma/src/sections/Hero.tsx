@@ -9,7 +9,7 @@ export function Hero() {
   return (
     <section id="accueil" className="h-screen p-4 md:p-6">
       <div className="relative h-full w-full rounded-2xl md:rounded-[2rem] overflow-hidden">
-        <Video src="./hero.mp4" />
+        <Video src="./hero.mp4" poster="./hero.jpg" />
         <div className="absolute inset-0 noise-overlay opacity-[0.7] mix-blend-overlay pointer-events-none" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/60" />
 

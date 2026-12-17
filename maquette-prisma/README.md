@@ -18,7 +18,7 @@ npm run dev
 
 ## Vidéos
 
-Les vidéos d'ambiance sont attendues dans `public/hero.mp4` et `public/projets.mp4`.
+Les vidéos d'ambiance (compressées) sont dans `public/hero.mp4` et `public/projets.mp4`, avec une image de couverture `.jpg` pour chacune.
 Sans elles, un fond dégradé s'affiche à la place.
 
 ## Aperçus

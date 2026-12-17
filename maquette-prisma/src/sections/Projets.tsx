@@ -43,10 +43,9 @@ export function Projets() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-2 md:gap-1 mt-12 md:mt-16 lg:min-h-[480px]">
           {/* Carte vidéo */}
           <Carte index={0} className="min-h-[320px] lg:min-h-0">
-            <Video src="./projets.mp4" />
+            <Video src="./projets.mp4" poster="./projets.jpg" />
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/70" />
             <div className="absolute bottom-0 left-0 right-0 p-6">
-              <p className="text-primary/70 text-[10px] tracking-[0.2em] uppercase mb-2">3 réalisations</p>
               <p className="text-2xl md:text-3xl leading-tight" style={{ color: '#E1E0CC' }}>
                 Ce sur quoi je travaille{' '}
                 <span className="font-serif italic">en ce moment.</span>
